@@ -2,6 +2,7 @@
 name: 날씨 정보 앱
 summary: 도시 이름을 입력하면 현재 날씨와 3일 예보를 한국어로 보여 주는 웹 앱
 status: done
+type: web
 stack: [HTML, CSS, JavaScript, WeatherAPI]
 tool:
 portfolio: public
@@ -10,6 +11,7 @@ demo: https://gomtr72.github.io/250713weatherapp/
 
 <!--
 status    : idea | in-progress | paused | done
+type      : web (웹앱) | desktop (PC 프로그램) | both (둘 다) | mobile (휴대폰 앱)
 tool      : Claude Code | Antigravity | 둘 다
 portfolio : public | summary | hidden
 2026-12-07 저장소의 코드와 커밋 기록을 바탕으로 정리한 기록이다.
